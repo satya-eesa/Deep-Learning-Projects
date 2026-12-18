@@ -1,0 +1,54 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Python byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Large datasets & downloaded archives (keep repo lightweight)
+plant_leaves/
+Tomato_*/
+Churn_Modelling.csv
+datasets/
+data/raw/
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Saved model weights & checkpoints
+*.keras
+*.h5
+*.hdf5
+*.pb
+*.onnx
+*.pt
+*.pth
+*.pkl
+
+# Standalone sample images (notebook plots remain embedded inside .ipynb)
+*.jpg
+*.jpeg
+*.png
+
+# Environment & secrets
+.env
+kaggle.json
+
+# OS & Editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
